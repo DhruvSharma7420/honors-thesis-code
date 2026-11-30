@@ -1,0 +1,18 @@
+setting,algorithm,mean
+Semi-supervised,Gaussian Mixture,0.9211766818150456
+Semi-supervised,Dense Autoencoder,0.9156722635835343
+Semi-supervised,Local Outlier Factor,0.8942929325957799
+Semi-supervised,Variational Autoencoder,0.862454728356219
+Semi-supervised,Isolation Forest,0.7731117071534398
+Semi-supervised,One-Class SVM,0.7551174540854232
+Supervised,XGBoost,0.9969068434112046
+Supervised,Random Forest,0.9968212068677761
+Supervised,k-NN,0.990629677478606
+Supervised,Decision Tree,0.9834706013509056
+Supervised,Logistic Regression,0.9790374319510798
+Supervised,Naive Bayes,0.9418179500985581
+Unsupervised,Unsupervised Gaussian Mixture,0.4778699359096474
+Unsupervised,Unsupervised Local Outlier Factor,0.4595008026022396
+Unsupervised,Unsupervised K-Means,0.3269718237197753
+Unsupervised,Unsupervised One-Class SVM,0.32316238198235053
+Unsupervised,Unsupervised Isolation Forest,0.31191157266778285
