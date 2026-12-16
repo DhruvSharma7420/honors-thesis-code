@@ -20,10 +20,11 @@ pip install -r requirements.txt
 Put the files in the same folder as the notebook:
 
 ```
-5G-NIDD/BTS1_BTS2_fields_preserved.csv
-NetsLab/Network_Dataset.csv
-NetsLab/archive.zip
-OpenIreland/dtst.csv
+./thesis.ipynb
+./5G-NIDD/BTS1_BTS2_fields_preserved.csv
+./NetsLab/Network_Dataset.csv
+./NetsLab/archive.zip
+./OpenIreland/dtst.csv
 ```
 
 Keep the NetsLab `archive.zip` from Kaggle as it is. The notebook reads the radio data straight from it.
