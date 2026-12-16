@@ -2,8 +2,7 @@
 
 Code for my BCS Honours thesis, *Comparative Analysis of Supervised, Semi-Supervised and Unsupervised Learning for Network Intrusion Detection on 5G and O-RAN Datasets* (Dalhousie University, 2026).
 
-**Note:** a full run from scratch takes more than a day. The thesis run recorded about 26 hours of tuning, training and testing alone, on an Intel Core Ultra 9 285H with 32 GB RAM. Most of it is the grid search for the supervised classifiers. Trained models are saved to `models/`, so later runs reuse them and are much faster.
-
+**Note:** a full run from scratch takes more than a day. The thesis run recorded about 26 hours of tuning, training and testing alone, on an Intel Core Ultra 9 285H with 32 GB RAM. Most of it is the grid search for the supervised classifiers. Trained models are saved to `models/`, so later runs reuse them and are much faster. The Kaggle `archive.zip` is about 23 GB. Keep it as it is: the notebook reads the radio data straight from it.
 ## Requirements
 - Python 3.14.5 (the version used for the thesis results)
 - The libraries included in requirements.txt
