@@ -6,7 +6,7 @@ Code for my BCS Honours thesis, *Comparative Analysis of Supervised, Semi-Superv
 
 ## Requirements
 - Python 3.14.5 (the version used for the thesis results)
-- The thesis experiments ran on an Intel Core Ultra 9 285H with 32 GB RAM. A full run from scratch takes several hours.
+- The libraries included in requirements.txt
 
 ```
 pip install -r requirements.txt
